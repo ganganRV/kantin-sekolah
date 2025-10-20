@@ -1,0 +1,14 @@
+admin
+{{ route('admin.karyawan.index') }}
+{{ route('admin.supplier.index') }}
+{{ route('admin.barang.index') }}
+{{ route('admin.transaksi.index') }}
+
+kasir1
+{{ route('kasir1.barang.index') }}
+{{ route('kasir1.transaksi.create') }}
+{{ route('kasir1.laporan.harian') }}
+{{ route('kasir1.laporan.bulanan') }}
+
+kasir2
+{{ route('kasir2.laporan.harian') }}
